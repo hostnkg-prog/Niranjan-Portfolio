@@ -16,10 +16,14 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="premium.css" />
     <script src="script.js" defer></script>
+    <script src="clips.js" defer></script>
+    <script src="premium.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
+    <div class="progress" aria-hidden="true"></div>
     <header class="site-header">
       <a class="brand" href="#home" aria-label="Niranjan V, home">
         <span class="brand-symbol">N<span>.</span></span>
@@ -29,6 +33,7 @@
         <span></span>
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#casting">Casting</a>
         <a href="#about">About</a>
         <a href="#work">Work</a>
         <a href="#approach">What I do</a>
@@ -41,7 +46,7 @@
       <section class="hero page-wrap" id="home">
         <div class="hero-copy">
           <p class="eyebrow"><span class="status-light"></span> KRISHNAGIRI, INDIA <span class="eyebrow-divider">/</span> OPEN TO OPPORTUNITIES</p>
-          <h1>People are<br />the <span>whole</span><br />point.</h1>
+          <h1><span class="line"><i>People are</i></span> <span class="line"><i>the <span>whole</span></i></span> <span class="line"><i>point.</i></span></h1>
           <p class="hero-summary">
             I’m Niranjan — a community and social media manager making digital
             spaces more engaging, organised, and human.
@@ -67,6 +72,15 @@
         <div class="proof-item"><span class="proof-index">01 /</span><p>Community<br />management</p></div>
         <div class="proof-item"><span class="proof-index">02 /</span><p>Content &<br />social media</p></div>
         <div class="proof-item"><span class="proof-index">03 /</span><p>Online events<br />& coordination</p></div>
+      </section>
+
+      <section class="casting section-wrap" id="casting">
+        <h2>On the mic.</h2>
+        <p>Clips from my esports casting. Pick one to watch.</p>
+        <div class="stage">
+          <div class="screen"><div class="wave" aria-hidden="true"><i style="animation-delay:-0.0s"></i><i style="animation-delay:-0.7s"></i><i style="animation-delay:-0.3s"></i><i style="animation-delay:-1.0s"></i><i style="animation-delay:-0.6s"></i><i style="animation-delay:-0.2s"></i><i style="animation-delay:-0.9s"></i><i style="animation-delay:-0.5s"></i><i style="animation-delay:-0.1s"></i><i style="animation-delay:-0.8s"></i><i style="animation-delay:-0.4s"></i><i style="animation-delay:-0.0s"></i><i style="animation-delay:-0.7s"></i><i style="animation-delay:-0.3s"></i><i style="animation-delay:-1.0s"></i><i style="animation-delay:-0.6s"></i><i style="animation-delay:-0.2s"></i><i style="animation-delay:-0.9s"></i><i style="animation-delay:-0.5s"></i><i style="animation-delay:-0.1s"></i><i style="animation-delay:-0.8s"></i><i style="animation-delay:-0.4s"></i><i style="animation-delay:-0.0s"></i><i style="animation-delay:-0.7s"></i></div><small>Clip coming soon</small></div>
+          <div class="clips"></div>
+        </div>
       </section>
 
       <section class="about section-wrap" id="about">
